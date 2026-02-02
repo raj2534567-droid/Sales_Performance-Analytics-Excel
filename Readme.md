@@ -47,7 +47,7 @@ Key insights derived from the analysis include:
 - Clear year-over-year growth and seasonal trends are visible  
 
 ### Business Insight Preview
-![Business Insight](Business_insight.png)
+![Business Insight](Business_Insight.png)
 
 ---
 
