@@ -50,6 +50,23 @@ Key insights derived from the analysis include:
 ![Business Insight](Business_Insight.png)
 
 ---
+## Key Analysis
+- Revenue trends (YoY growth: 14.58%)
+- Weekday vs Weekend performance
+- Category and product performance
+- Customer segmentation (Gender, Age group)
+
+## Insights
+- Revenue increased significantly in 2024
+- Weekends generate higher revenue than weekdays
+- Sports category is the top-performing segment
+- Female customers contribute the majority of revenue
+- Age group 25–40 is the most valuable segment
+
+##  Recommendations
+- Focus marketing on high-value customer segments
+- Improve performance of low-revenue products
+- Optimize pricing and promotions during peak periods
 
 ## How to Run the Project
 This is a fully Excel-based project; no coding or setup is required.
